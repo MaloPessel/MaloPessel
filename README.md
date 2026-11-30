@@ -1,6 +1,6 @@
 ## Salut, moi c'est Malo
 
-Étudiant en **Master IA & Big Data à l'ETNA** et **alternant Data chez Polynom**. Au travail, je construis des pipelines de données (Python, SQL, BigQuery, Talend). Sur mon temps libre, je fais des applis et des jeux web.
+En **3e année de Bachelor à l'ETNA** (parcours IA & Big Data, Master prévu en 2027) et **alternant Data chez Polynom**. Au travail, je construis des pipelines de données (Python, SQL, BigQuery, Talend). Sur mon temps libre, je fais des applis et des jeux web.
 
 **Portfolio :** [portfolio-malo-pessel.netlify.app](https://portfolio-malo-pessel.netlify.app) · **LinkedIn :** [malo-pessel](https://www.linkedin.com/in/malo-pessel-577474227)
 
